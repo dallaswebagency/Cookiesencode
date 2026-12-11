@@ -42,6 +42,20 @@
   </div>
 </section>
 
+<!-- ================= PERKS BAND ================= -->
+<section class="perks">
+  <div class="container perks__inner">
+    <ul class="perks__pills">
+      <li>No hiring</li><li>Fixed monthly fee</li><li>You own everything</li><li>Month to month after 3 months</li>
+    </ul>
+    <ul class="perks__list">
+      <li>A named project lead on every plan</li>
+      <li>First AI win live within 30 days</li>
+      <li>A report every month on what shipped</li>
+    </ul>
+  </div>
+</section>
+
 <!-- ================= PROBLEMS ================= -->
 <section class="section">
   <div class="container">
@@ -117,7 +131,7 @@
     <div class="services">
       <article class="service service--lead reveal">
         {{bitfield:21:40:22}}
-        <span class="service__num">AI &amp; AUTOMATION</span>
+        <div class="service__head"><span class="icon-tile"><svg aria-hidden="true"><use href="#i-ai"/></svg></span><span class="service__num">AI &amp; AUTOMATION</span></div>
         <h3>Put AI to work across your business</h3>
         <p>We design AI that does real work: answering customers, qualifying leads, reading documents and moving data between your tools, with your people kept in control.</p>
         <ul class="bits">
@@ -132,7 +146,7 @@
       </article>
 
       <article class="service service--alt reveal d1">
-        <span class="service__num">CUSTOM SOFTWARE</span>
+        <div class="service__head"><span class="icon-tile"><svg aria-hidden="true"><use href="#i-code"/></svg></span><span class="service__num">CUSTOM SOFTWARE</span></div>
         <h3>Software built around how you work</h3>
         <p>Portals, dashboards, SaaS products and apps, designed and built by one team and kept up to date.</p>
         <ul class="bits">
@@ -147,7 +161,7 @@
       </article>
 
       <article class="service service--alt reveal d2">
-        <span class="service__num">DIGITAL GROWTH</span>
+        <div class="service__head"><span class="icon-tile"><svg aria-hidden="true"><use href="#i-growth"/></svg></span><span class="service__num">DIGITAL GROWTH</span></div>
         <h3>Get found and turn visits into leads</h3>
         <p>Show up in Google and in AI answers, then convert that attention with focused campaigns and better pages.</p>
         <ul class="bits">
@@ -171,113 +185,26 @@
     </div>
     <ol class="steps">
       <li class="step reveal">
-        <span class="step__when">Weeks 1–2</span>
+        <span class="icon-tile"><svg aria-hidden="true"><use href="#i-search"/></svg></span><span class="step__when">Weeks 1–2</span>
         <h3>AI Discovery Sprint</h3>
         <p>We interview your team, audit your tools and data, and rank every AI opportunity by hours saved and revenue impact.</p>
       </li>
       <li class="step reveal d1">
-        <span class="step__when">Week 3</span>
+        <span class="icon-tile"><svg aria-hidden="true"><use href="#i-map"/></svg></span><span class="step__when">Week 3</span>
         <h3>Roadmap sign-off</h3>
         <p>You approve the first 90 days. Every item has an hour estimate, so you see exactly what your plan buys.</p>
       </li>
       <li class="step reveal d2">
-        <span class="step__when">By day 30</span>
+        <span class="icon-tile"><svg aria-hidden="true"><use href="#i-rocket"/></svg></span><span class="step__when">By day 30</span>
         <h3>First win goes live</h3>
         <p>One automation or AI assistant launches early, so you see the value before the bigger builds start.</p>
       </li>
       <li class="step reveal d3">
-        <span class="step__when">Every month</span>
+        <span class="icon-tile"><svg aria-hidden="true"><use href="#i-report"/></svg></span><span class="step__when">Every month</span>
         <h3>Build, ship, report</h3>
         <p>Plan, build, launch and train. A monthly report shows hours used, what shipped and what it achieved.</p>
       </li>
     </ol>
-  </div>
-</section>
-
-<!-- ================= PLANS ================= -->
-<section class="section" id="plans">
-  <div class="container">
-    <div class="sec-head">
-      <div>
-        <span class="label">Plans &amp; pricing</span>
-        <h2>Simple monthly plans. No hiring, no surprises.</h2>
-      </div>
-      <p class="lead">Prices in USD. Every plan includes a project lead, monthly roadmap and report, and you own everything we build.</p>
-    </div>
-
-    <div class="plans">
-      <article class="plan reveal">
-        <div class="plan__top"><h3>AI Starter</h3></div>
-        <p class="plan__for">Small businesses taking their first step into AI.</p>
-        <div class="plan__price">$1,490<small>/ month</small></div>
-        <div class="plan__hours">30 team hours</div>
-        <ul class="bits">
-          <li>1 AI chatbot or automation live in 6 weeks</li>
-          <li>Care of your existing site or app</li>
-          <li>Monthly report and email support</li>
-        </ul>
-        <a class="btn btn--ghost" href="book-a-call/">Start with Starter</a>
-      </article>
-
-      <article class="plan plan--featured reveal d1">
-        <div class="plan__top"><h3>AI Partner</h3><span class="pill pill--gold">Most popular</span></div>
-        <p class="plan__for">Growing businesses ready to automate several areas.</p>
-        <div class="plan__price">$2,990<small>/ month</small></div>
-        <div class="plan__hours">70 team hours</div>
-        <ul class="bits">
-          <li>A new AI agent or automation most months</li>
-          <li>Custom features or SEO from the same hours</li>
-          <li>Project lead, fortnightly call, Slack channel</li>
-        </ul>
-        <a class="btn btn--gold" href="book-a-call/">Become an AI Partner <svg><use href="#i-arrow"/></svg></a>
-      </article>
-
-      <article class="plan reveal d2">
-        <div class="plan__top"><h3>AI Team</h3></div>
-        <p class="plan__for">Startups, SaaS products and multi-location businesses.</p>
-        <div class="plan__price">$5,990<small>/ month</small></div>
-        <div class="plan__hours">150 team hours</div>
-        <ul class="bits">
-          <li>AI engineer, developer, designer and marketer as needed</li>
-          <li>Weekly sprints and demos, priority support</li>
-          <li>Quarterly strategy review</li>
-        </ul>
-        <a class="btn btn--ghost" href="book-a-call/">Build your AI Team</a>
-      </article>
-    </div>
-
-    <div class="plans__note">
-      <p><strong>Start with a 2-week AI Discovery Sprint for $990.</strong> You get a ranked list of AI opportunities and a 90-day roadmap. The fee comes off your first month on AI Partner or above.</p>
-      <a class="link" href="pricing/">Compare all plans <svg><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= HIRE A TEAM ================= -->
-<section class="section plate">
-  <div class="container hire">
-    <div class="reveal">
-      <span class="label">Hire a dedicated team</span>
-      <h2>Need people full time? Rent the specialists, skip the hiring.</h2>
-      <p class="lead" style="margin-top:22px">For startups, SaaS companies and agencies with steady work. Full time is 160 hours a month with overlap in your time zone and a senior lead reviewing the work. Half-time options too.</p>
-      <ul class="bits" style="margin:30px 0 38px; color:var(--on-dark-text)">
-        <li>Replacement within 10 working days if anyone leaves</li>
-        <li>Holiday cover, QA and code review included</li>
-        <li>Works in your tools and repos, under NDA</li>
-      </ul>
-      <a class="btn btn--gold" href="hire-a-team/">Build your team <svg><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="reveal d1">
-      <div class="roles">
-        <div class="role"><div><strong>AI / automation engineer</strong><span>LLM apps, agents, RAG, n8n and Make</span></div><b>$4,490<small>/mo</small></b></div>
-        <div class="role"><div><strong>Full-stack developer</strong><span>React, Next.js, Node, Laravel</span></div><b>$3,490<small>/mo</small></b></div>
-        <div class="role"><div><strong>Mobile app developer</strong><span>Flutter, React Native</span></div><b>$3,490<small>/mo</small></b></div>
-        <div class="role"><div><strong>WordPress / Shopify developer</strong><span>Sites, stores, speed and security</span></div><b>$2,490<small>/mo</small></b></div>
-        <div class="role"><div><strong>UI/UX designer</strong><span>Product design, prototypes, design systems</span></div><b>$2,490<small>/mo</small></b></div>
-        <div class="role"><div><strong>SEO / GEO &amp; ads specialist</strong><span>AI SEO, local SEO, Google and Meta Ads</span></div><b>$1,990<small>/mo</small></b></div>
-      </div>
-      <p class="hire__example"><strong>Example:</strong> an AI engineer and a full-stack developer full time, plus a half-time designer, comes to <strong>$9,350 a month</strong>.</p>
-    </div>
   </div>
 </section>
 
@@ -318,7 +245,7 @@
         <ul class="bits">
           <li>White-label AI, development and SEO</li>
           <li>No partner logos, domains or surprise faces</li>
-          <li>Partner pricing at 15% off</li>
+          <li>Partner pricing for agencies</li>
         </ul>
         <a class="link" href="agency-partners/">Become a partner <svg><use href="#i-arrow"/></svg></a>
       </article>
@@ -346,7 +273,7 @@
           <tr><th>Skills you get</th><td>One person, one skill set</td><td>One skill per freelancer</td><td class="us">AI, development, design and growth in one plan</td></tr>
           <tr><th>Who manages the work</th><td>You</td><td>You</td><td class="us">A named project lead</td></tr>
           <tr><th>If someone leaves</th><td>Start hiring again</td><td>Work stops</td><td class="us">Replaced within 10 working days</td></tr>
-          <tr><th>Monthly cost</th><td>Salary, benefits, tools and overheads</td><td>Varies, hard to predict</td><td class="us">One fixed fee from $1,490</td></tr>
+          <tr><th>Monthly cost</th><td>Salary, benefits, tools and overheads</td><td>Varies, hard to predict</td><td class="us">One fixed monthly fee</td></tr>
           <tr><th>Who owns the work</th><td>You</td><td>Depends on the contract</td><td class="us">You, always</td></tr>
         </tbody>
       </table>
@@ -374,16 +301,22 @@
   </div>
 </section>
 
-<!-- ================= FINAL CTA ================= -->
-<section class="section cta plate night">
+<!-- ================= BOOKING CARD ================= -->
+<section class="section booking plate night">
   {{bitfield:42:60:26}}
   <div class="container">
-    <div class="cta__inner reveal">
-      <span class="label">Start here</span>
+    <div class="booking__card reveal">
+      <span class="booking__mark on-light"><svg class="logo" viewBox="-40 -40 80 80" aria-hidden="true"><use href="#ce-symbol" x="-40" y="-40" width="80" height="80"/></svg></span>
+      <ul class="booking__tags"><li>30 minutes</li><li>Free</li><li>Video call</li></ul>
       <h2>Growth, <span class="gold">encoded.</span></h2>
-      <p>Tell us what slows your business down. In 30 minutes we'll show you where AI can help and what it would take.</p>
-      <div class="hero__ctas">
-        <a class="btn btn--gold" href="book-a-call/">Book a free AI call <svg><use href="#i-arrow"/></svg></a>
+      <p>Tell us what slows your business down. On a free call we'll show you where AI can help, what it would take and which plan fits.</p>
+      <ul class="booking__get">
+        <li>Two or three AI opportunities for your business</li>
+        <li>A rough timeline and cost</li>
+        <li>No pressure, no obligation</li>
+      </ul>
+      <div class="booking__ctas">
+        <a class="btn btn--gold" href="book-a-call/">Book your free call <svg><use href="#i-arrow"/></svg></a>
         <a class="btn btn--ghost" href="pricing/">See plans &amp; pricing</a>
       </div>
     </div>
