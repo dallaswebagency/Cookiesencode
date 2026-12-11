@@ -238,18 +238,25 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .stats span { display: block; margin-top: 10px; font-size: .95rem; color: var(--pewter); }
 .stats li:last-child b { color: var(--pale-champagne); }
 
-/* Problems: boxed cards, problem on top, our fix in the footer */
-.problems { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.problem { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; transition: border-color .3s, transform .35s var(--ease), box-shadow .35s var(--ease); }
-.problem:hover { border-color: var(--champagne); transform: translateY(-4px); box-shadow: 0 24px 48px -28px rgba(16, 20, 31, .35); }
-.problem__body { padding: 32px 30px 28px; flex: 1; }
-.problem__icon { width: 46px; height: 46px; border-radius: var(--r-card); background: var(--midnight); display: grid; place-items: center; margin-bottom: 26px; }
-.problem__icon svg { width: 22px; height: 22px; color: var(--pale-champagne); }
-.problem h3 { font-size: 1.32rem; margin: 0 0 10px; }
-.problem p { color: var(--muted); font-size: .98rem; margin: 0; }
-.problem .fix { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 18px 30px 20px; background: var(--mist); border-top: 1px solid var(--line); font-size: .95rem; font-weight: 500; color: var(--midnight); transition: background .3s; }
-.problem .fix small { font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--deep-champagne); white-space: nowrap; }
-.problem:hover .fix { background: var(--silk); }
+/* Problems: boxed cards, problem on top, our fix in a dark footer */
+.problems { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.problem { position: relative; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; box-shadow: 0 1px 2px rgba(16, 20, 31, .04), 0 12px 32px -22px rgba(16, 20, 31, .28); transition: border-color .35s, transform .4s var(--ease), box-shadow .4s var(--ease); }
+.problem::before { content: ""; position: absolute; right: -6px; top: 70px; width: 120px; height: 110px; pointer-events: none; opacity: .55;
+  background-image: radial-gradient(var(--haze) 1.6px, transparent 1.7px); background-size: 12px 12px;
+  -webkit-mask-image: linear-gradient(225deg, #000 20%, transparent 75%); mask-image: linear-gradient(225deg, #000 20%, transparent 75%); }
+.problem:hover { border-color: var(--champagne); transform: translateY(-6px); box-shadow: 0 2px 4px rgba(16, 20, 31, .05), 0 34px 60px -30px rgba(16, 20, 31, .45); }
+.problem__body { position: relative; padding: 32px 30px 30px; flex: 1; }
+.problem__icon { width: 52px; height: 52px; border-radius: 6px; background: var(--midnight); color: var(--pale-champagne); display: grid; place-items: center; margin-bottom: 28px; transition: background .35s, color .35s, transform .4s var(--ease); }
+.problem__icon svg { width: 24px; height: 24px; }
+.problem:hover .problem__icon { background: var(--pale-champagne); color: var(--midnight); transform: rotate(-6deg); }
+.problem__tag { position: absolute; top: 32px; right: 30px; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--white); font-size: .74rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--steel); }
+.problem h3 { font-size: 1.38rem; margin: 0 0 12px; }
+.problem p { color: var(--muted); font-size: .99rem; margin: 0; }
+.problem .fix { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 30px 22px; background: var(--midnight); color: var(--white); font-size: .98rem; font-weight: 500; transition: background .35s; }
+.problem .fix small { display: block; margin-bottom: 4px; font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--pale-champagne); }
+.problem .fix svg { width: 20px; height: 20px; flex: none; color: var(--pale-champagne); transition: transform .35s var(--ease); }
+.problem:hover .fix { background: var(--night); }
+.problem:hover .fix svg { transform: translateX(5px); }
 
 /* Icon tiles */
 .icon-tile { width: 48px; height: 48px; flex: none; border-radius: var(--r-card); display: grid; place-items: center; background: var(--midnight); color: var(--pale-champagne); }
