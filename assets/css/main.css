@@ -418,11 +418,22 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .aud--dark h3 { color: var(--white); }
 .aud--dark p { color: var(--on-dark-text); }
 .aud--gold p { color: var(--night); }
-.aud__list { display: grid; gap: 12px; margin-bottom: 30px; font-size: .96rem; color: var(--midnight); }
+.aud__list { display: grid; gap: 13px; margin-bottom: 28px; font-size: .95rem; line-height: 1.5; color: var(--muted); }
 .aud--dark .aud__list { color: var(--white); }
-.aud__list li { display: flex; gap: 12px; align-items: baseline; }
-.aud__list li::before { content: ""; width: .5em; height: .5em; flex: none; background: var(--champagne); }
-.aud--gold .aud__list li::before { background: var(--midnight); }
+.aud__list li { display: flex; gap: 11px; align-items: flex-start; }
+.aud__list li svg { width: 18px; height: 18px; flex: none; margin-top: 2px; padding: 3px; border-radius: 50%; background: var(--midnight); color: var(--pale-champagne); }
+.aud--dark .aud__list li svg { background: var(--pale-champagne); color: var(--midnight); }
+.aud__list b { display: block; font-weight: 600; color: var(--midnight); }
+.aud--dark .aud__list { color: var(--on-dark-text); }
+.aud--dark .aud__list b { color: var(--white); }
+.aud--gold .aud__list { color: var(--night); }
+.aud__sub { display: block; margin-bottom: 14px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--deep-champagne); }
+.aud--dark .aud__sub { border-color: var(--on-dark-line); color: var(--pale-champagne); }
+.aud--gold .aud__sub { border-color: rgba(16,20,31,.15); color: var(--midnight); }
+.aud__fits { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 30px; }
+.aud__fits li { padding: 5px 11px; border-radius: 999px; font-size: .8rem; font-weight: 500; background: var(--mist); color: var(--midnight); }
+.aud--dark .aud__fits li { background: var(--night); color: var(--silver); border: 1px solid var(--on-dark-line); }
+.aud--gold .aud__fits li { background: rgba(255,255,255,.5); }
 .aud__foot { margin: auto -32px 0; padding: 20px 32px 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--line); }
 .aud--dark .aud__foot { border-color: var(--on-dark-line); }
 .aud--gold .aud__foot { border-color: rgba(16, 20, 31, .15); }
