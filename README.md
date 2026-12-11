@@ -1,10 +1,11 @@
-# CookiesEncode website
+# Cookies Encode website
 
-Static HTML/CSS/JS build of cookiesencode.com (formerly Dallas Web Agency).
+Static site, built on the Cookies Encode Brand Book (Midnight, Cool White, Pale Champagne; Jost, Inter, JetBrains Mono).
 
-- `index.html`: homepage (Phase 2, awaiting approval)
-- `assets/css/main.css`: design system tokens and components
-- `assets/js/main.js`: header, mobile nav, scroll reveal
-- `assets/img/`: logo (light and dark backgrounds), icon
+## How it's built
+- `src/partials/` holds the shared logo sprite, header (with the menu) and footer.
+- `src/pages/` holds one file per page. The `<!--meta {...} -->` block at the top sets the title, description, URL path, active menu item and any extra schema.
+- `assets/css/main.css` is the design system. `assets/js/main.js` handles the header, mobile menu and scroll reveals.
+- Run `python3 build.py` to generate every page's `index.html` at its URL path (GitHub Pages ready).
 
-Placeholders are marked with `PLACEHOLDER` comments in the HTML.
+Placeholders still to confirm are marked `PLACEHOLDER` in the source.
