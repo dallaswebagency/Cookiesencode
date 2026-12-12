@@ -1260,3 +1260,13 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
   .mega__links a { display: block; }
   .mega__new { background: var(--pale-champagne); color: var(--midnight); margin-left: 6px; }
 }
+/* Pricing: services included in every plan */
+.plan__svc { margin-top: 24px; padding-top: 22px; border-top: 1px dashed var(--line); }
+.plan--pop .plan__svc { border-color: var(--on-dark-line); }
+.plan__svc-t { display: block; font: 500 .7rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--deep-champagne); margin-bottom: 14px; }
+.plan--pop .plan__svc-t { color: var(--pale-champagne); }
+.plan__svc ul { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.plan__svc li { display: flex; align-items: center; gap: 8px; font-size: .86rem; padding: 8px 10px; border-radius: 8px; background: var(--mist); color: var(--midnight); line-height: 1.2; }
+.plan__svc li svg { width: 15px; height: 15px; flex: none; color: var(--deep-champagne); }
+.plan--pop .plan__svc li { background: rgba(255,255,255,.06); color: var(--white); }
+.plan--pop .plan__svc li svg { color: var(--pale-champagne); }
