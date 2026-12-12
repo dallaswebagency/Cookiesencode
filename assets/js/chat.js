@@ -8,7 +8,7 @@
   var BOOK = (document.querySelector('a[href*="book-a-call/"]') || {}).href || 'book-a-call/';
 
   var steps = [
-    { key: 'service', bot: "Hi! I'm the Cookies Encode assistant. What would you like help with?",
+    { key: 'service', bot: "Hi, I'm Emma, the AI assistant at Cookies Encode. What would you like help with today?",
       options: ['AI agents & chatbots', 'Automations', 'AI product or MVP', 'Custom software or app', 'Website or Shopify', 'SEO & ads', 'Not sure yet'] },
     { key: 'problem', bot: "Got it. In a sentence or two, what's the problem you'd like to solve?", input: 'text', placeholder: 'e.g. We miss calls after hours and lose leads' },
     { key: 'who', bot: 'Thanks. Which best describes you?', options: ['Business', 'Startup or SaaS', 'Agency', 'Something else'] },
@@ -26,9 +26,9 @@
   root.innerHTML =
     '<button class="cb__launch" type="button" aria-expanded="false" aria-controls="cb-panel">' +
       '<span class="cb__dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>' +
-      '<span class="cb__label">Chat with us</span></button>' +
+      '<span class="cb__label">Chat with Emma</span></button>' +
     '<section class="cb__panel" id="cb-panel" role="dialog" aria-label="Chat with Cookies Encode" hidden>' +
-      '<header class="cb__head"><span class="cb__avatar">CE</span><div><b>Cookies Encode</b><small><i></i>Usually replies within one business day</small></div>' +
+      '<header class="cb__head"><span class="cb__avatar"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#DCC8A2"/><path d="M9 33c1-7 5-10 11-10s10 3 11 10a19 19 0 0 1-22 0z" fill="#10141F"/><path d="M11 21c-1-8 3-13 9-13s10 5 9 13c-1 3-2 5-3 6l-1-8c-2-1-6-2-10-4-1 3-2 5-3 6l-1 6c-1-1-1-3 0-6z" fill="#5A3E2B"/><circle cx="20" cy="18" r="6.5" fill="#F1D9C4"/><path d="M13.5 17c1-5 4-7 7-7s5 2 6 6c-3-1-6-3-8-5-1 3-3 5-5 6z" fill="#5A3E2B"/></svg></span><div><b>Emma</b><small><i></i>AI assistant at Cookies Encode</small></div>' +
       '<button class="cb__close" type="button" aria-label="Close chat">&times;</button></header>' +
       '<div class="cb__log" aria-live="polite"></div>' +
       '<div class="cb__foot"></div>' +
