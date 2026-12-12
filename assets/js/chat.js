@@ -55,7 +55,7 @@
 
   function ask() {
     var s = steps[i];
-    if (!s) return review();
+    if (!s) return submit();
     typing(function () {
       say(s.bot);
       clearFoot();
@@ -111,10 +111,12 @@
 
   function submit() {
     clearFoot();
-    var t = say('Sending...', 'bot');
+    var t = say('<span></span><span></span><span></span>', 'bot', true); t.classList.add('cb__typing');
     var body = {
       _subject: 'New website chat enquiry: ' + (data.service || '') + ' (' + data.name + ')',
       _template: 'table', _captcha: 'false', _replyto: data.email, _honey: '',
+      email: data.email,
+      _autoresponse: 'Hi ' + data.name.split(' ')[0] + ', thank you for reaching out to Cookies Encode (formerly Dallas Web Agency). We have received your enquiry about ' + (data.service || 'your project') + ' and our team will get back to you within a few hours. If you would like to talk sooner, you can book a free 30-minute call here: ' + BOOK + '. Talk soon, the Cookies Encode team.',
       page: location.href
     };
     Object.keys(labels).forEach(function (k) { body[labels[k]] = data[k] || '-'; });
@@ -122,8 +124,8 @@
       .then(function (r) { if (!r.ok) throw new Error('send failed'); return r.json(); })
       .then(function () {
         t.remove();
-        say('Done! Your enquiry is with our team and we\'ll reply to ' + esc(data.email) + ' within one business day.', 'bot', true);
-        say('Want to skip the wait? <a href="' + BOOK + '">Book a free 30-minute call</a>.', 'bot', true);
+        say('Thank you, ' + esc(data.name.split(' ')[0]) + '! Your enquiry has been sent. Our team will reach out to you within a few hours.', 'bot', true);
+        say('We\'ve also emailed a confirmation to ' + esc(data.email) + '. Want to talk sooner? <a href="' + BOOK + '">Book a free 30-minute call</a>.', 'bot', true);
         done();
       })
       .catch(function () {
