@@ -186,6 +186,8 @@
     const btn = form.querySelector('button[type=submit]'); btn.disabled = true;
     const url = form.dataset.endpoint;
     if (url && human) {
+      const subj = form.querySelector('[name=_subject][data-dynamic]');
+      if (subj) { const nm = (form.querySelector('[name=name]') || {}).value || 'website visitor', tp = (form.querySelector('[name=topic]') || {}).value; subj.value = 'New enquiry from ' + nm.trim() + (tp ? ' | ' + tp : '') + ' | Cookies Encode website'; }
       const fd = new FormData(form); fd.delete('cap');
       try { await fetch(url, { method: 'POST', body: fd, headers: { Accept: 'application/json' } }); } catch (_) {}
     }
