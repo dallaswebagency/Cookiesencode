@@ -1180,3 +1180,45 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .topbar__brand b { color: var(--white); font-weight: 600; }
 @media (max-width: 1100px) { .topbar { display: block !important; } .topbar__inner { height: 34px; } }
 @media (max-width: 1100px) { .site-header.is-open .nav__menu { top: 114px; height: calc(100dvh - 114px); } }
+/* Platform ecosystem */
+.eco__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+.eco__grp { background: var(--mist); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+.eco__grp h3 { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--deep-champagne); margin: 0 0 16px; font-weight: 600; }
+.eco__grp ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.eco__grp li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: .88rem; font-weight: 500; color: var(--midnight); transition: transform .2s, box-shadow .2s, border-color .2s; }
+.eco__grp li:hover { transform: translateY(-2px); border-color: var(--champagne); box-shadow: 0 8px 20px rgba(16,20,31,.08); }
+.eco__grp li svg { width: 22px; height: 22px; flex: none; }
+.eco__mono { width: 22px; height: 22px; flex: none; border-radius: 6px; background: var(--midnight); color: var(--pale-champagne); font: 600 .62rem/22px var(--font-body); text-align: center; }
+.eco__note { text-align: center; margin-top: 28px; color: var(--steel); font-size: .95rem; }
+@media (max-width: 1000px) { .eco__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .eco__grid { grid-template-columns: 1fr; } .eco__grp ul { grid-template-columns: 1fr 1fr; } }
+/* White-label plans table */
+.wl-plans { overflow-x: auto; margin-top: 40px; border: 1px solid var(--line); border-radius: 14px; }
+.wl-plans table { width: 100%; border-collapse: collapse; min-width: 720px; }
+.wl-plans th, .wl-plans td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--line); font-size: .95rem; vertical-align: top; }
+.wl-plans th { font-size: 1.05rem; background: var(--mist); }
+.wl-plans th small { display: block; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--deep-champagne); margin-top: 4px; }
+.wl-plans td:first-child { color: var(--steel); font-weight: 500; width: 22%; }
+.wl-plans .is-pop { background: #F7F3EA; }
+.wl-plans th.is-pop { background: var(--midnight); color: var(--white); }
+.wl-plans th.is-pop small { color: var(--pale-champagne); }
+.wl-plans svg { width: 18px; height: 18px; color: var(--deep-champagne); }
+.wl-plans b { font-size: 1.25rem; }
+.wl-plans tr:last-child td { border-bottom: 0; }
+.wl-plans__cta { display: flex; gap: 12px; justify-content: center; margin-top: 28px; flex-wrap: wrap; }
+/* Client reviews */
+.rvws__score { text-align: right; }
+.rvws__stars { display: inline-flex; gap: 3px; }
+.rvws__stars svg { width: 20px; height: 20px; fill: #00B67A; }
+.rvws__score p { margin: 6px 0 2px; font-size: .98rem; }
+.rvws__score small { color: var(--steel); font-size: .82rem; }
+.rvws__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+.rvw { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 26px 24px 22px; display: flex; flex-direction: column; position: relative; }
+.rvw__q { font: italic 400 4rem/1 var(--font-serif, "Instrument Serif"), serif; color: var(--champagne); height: 30px; }
+.rvw blockquote { margin: 10px 0 22px; font-size: 1.02rem; line-height: 1.6; color: var(--midnight); flex: 1; }
+.rvw figcaption { display: flex; gap: 12px; align-items: center; padding-top: 16px; border-top: 1px solid var(--line); }
+.rvw__av { width: 40px; height: 40px; border-radius: 50%; background: var(--midnight); color: var(--pale-champagne); display: grid; place-items: center; font-weight: 600; font-size: .85rem; flex: none; }
+.rvw b { display: block; font-size: .95rem; }
+.rvw small { color: var(--steel); font-size: .8rem; }
+@media (max-width: 1000px) { .rvws__grid { grid-template-columns: 1fr 1fr; } .rvws__score { text-align: left; } }
+@media (max-width: 640px) { .rvws__grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; } .rvw { flex: 0 0 84%; scroll-snap-align: start; } }
