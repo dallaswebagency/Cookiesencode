@@ -122,6 +122,56 @@
   }));
 
   // Lead magnet forms: posts to data-endpoint (set to your email tool) then shows the thank-you state
+
+  // Anti-bot check for forms with [data-cap]: distorted canvas code + honeypot + timing + real interaction
+  document.querySelectorAll('[data-cap]').forEach((box) => {
+    const form = box.closest('form'), cv = box.querySelector('canvas'), input = box.querySelector('input'), msg = box.querySelector('.cap__msg');
+    const ctx = cv.getContext('2d'), CH = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    let code = '', fails = 0, lockedUntil = 0, touched = false;
+    const born = Date.now();
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    const draw = () => {
+      code = Array.from({ length: 6 }, () => CH[Math.floor(Math.random() * CH.length)]).join('');
+      const w = cv.width, h = cv.height;
+      ctx.clearRect(0, 0, w, h);
+      const g = ctx.createLinearGradient(0, 0, w, h); g.addColorStop(0, '#EDE4D2'); g.addColorStop(1, '#D3D6DD');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+      for (let i = 0; i < 140; i++) { ctx.fillStyle = `rgba(16,20,31,${rnd(.05, .35)})`; ctx.fillRect(rnd(0, w), rnd(0, h), rnd(1, 3), rnd(1, 3)); }
+      for (let i = 0; i < 7; i++) { ctx.strokeStyle = `rgba(${i % 2 ? '116,96,61' : '16,20,31'},${rnd(.25, .6)})`; ctx.lineWidth = rnd(1, 2.4); ctx.beginPath(); ctx.moveTo(rnd(0, w * .2), rnd(0, h)); ctx.bezierCurveTo(rnd(0, w), rnd(0, h), rnd(0, w), rnd(0, h), rnd(w * .8, w), rnd(0, h)); ctx.stroke(); }
+      const fonts = ['Georgia', 'Courier New', 'Verdana', 'Trebuchet MS', 'Times New Roman'];
+      [...code].forEach((c, i) => {
+        ctx.save();
+        ctx.translate(22 + i * 38 + rnd(-4, 4), h / 2 + rnd(-6, 8));
+        ctx.rotate(rnd(-.45, .45)); ctx.transform(1, rnd(-.25, .25), rnd(-.3, .3), 1, 0, 0);
+        ctx.font = `${Math.random() > .5 ? 'bold ' : ''}${Math.round(rnd(30, 38))}px ${fonts[Math.floor(Math.random() * fonts.length)]}`;
+        ctx.textBaseline = 'middle'; ctx.fillStyle = ['#10141F', '#74603D', '#1B2030', '#5A6072'][i % 4];
+        ctx.fillText(c, 0, 0);
+        ctx.restore();
+      });
+      // wave distortion
+      const img = ctx.getImageData(0, 0, w, h), out = ctx.createImageData(w, h), amp = rnd(2.5, 4.5), per = rnd(18, 30), ph = rnd(0, 6.3);
+      for (let y = 0; y < h; y++) { const dx = Math.round(amp * Math.sin(y / per * 6.28 + ph)); for (let x = 0; x < w; x++) { const sx = Math.min(w - 1, Math.max(0, x + dx)), s = (y * w + sx) * 4, d = (y * w + x) * 4; out.data[d] = img.data[s]; out.data[d + 1] = img.data[s + 1]; out.data[d + 2] = img.data[s + 2]; out.data[d + 3] = 255; } }
+      ctx.putImageData(out, 0, 0);
+      for (let i = 0; i < 3; i++) { ctx.strokeStyle = 'rgba(16,20,31,.45)'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(0, rnd(10, h - 10)); ctx.lineTo(w, rnd(10, h - 10)); ctx.stroke(); }
+      input.value = '';
+    };
+    draw();
+    box.querySelector('.cap__new').addEventListener('click', () => { draw(); msg.hidden = true; input.focus(); });
+    ['keydown', 'pointerdown', 'touchstart'].forEach((ev) => form.addEventListener(ev, () => { touched = true; }, { passive: true }));
+    form._capCheck = () => {
+      const say = (t) => { msg.textContent = t; msg.hidden = false; };
+      const hp = form.querySelector('[name=_honey]');
+      if ((hp && hp.value) || !touched || Date.now() - born < 4000) return 'bot';
+      if (Date.now() < lockedUntil) { say('Too many tries. Please wait a few seconds and try the new code.'); return false; }
+      if (input.value.trim().toUpperCase() !== code) {
+        fails++; if (fails >= 3) { lockedUntil = Date.now() + 20000; fails = 0; }
+        input.setAttribute('aria-invalid', 'true'); say('That code didn\'t match. Here is a new one.'); draw(); input.focus(); return false;
+      }
+      input.setAttribute('aria-invalid', 'false'); msg.hidden = true; return true;
+    };
+    form._capReset = draw;
+  });
+
   document.querySelectorAll('form[data-lead]').forEach((form) => form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const err = form.querySelector('.lead-form__error');
@@ -131,11 +181,15 @@
       i.setAttribute('aria-invalid', bad ? 'true' : 'false'); if (bad) ok = false;
     });
     err.hidden = ok; if (!ok) return;
+    let human = true;
+    if (form._capCheck) { const r = form._capCheck(); if (r === false) return; if (r === 'bot') human = false; }
     const btn = form.querySelector('button[type=submit]'); btn.disabled = true;
     const url = form.dataset.endpoint;
-    if (url) {
-      try { await fetch(url, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } }); } catch (_) {}
+    if (url && human) {
+      const fd = new FormData(form); fd.delete('cap');
+      try { await fetch(url, { method: 'POST', body: fd, headers: { Accept: 'application/json' } }); } catch (_) {}
     }
+    if (form.dataset.redirect && human) { window.location.href = form.dataset.redirect; return; }
     form.querySelector('.lead-form__done').hidden = false;
   }));
 
