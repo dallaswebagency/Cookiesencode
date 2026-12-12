@@ -90,7 +90,7 @@ def build_page(src):
 
     html = HEAD.format(title=meta["title"], description=meta["description"], url=url, base=base, schema=schema)
     html += sprite + header + '<main id="main">\n' + body + "</main>\n" + footer
-    html += f'<script src="{base}assets/js/main.js" defer></script>\n</body>\n</html>\n'
+    html += f'<script src="{base}assets/js/main.js" defer></script>\n<script src="{base}assets/js/chat.js" defer></script>\n</body>\n</html>\n'
 
     for key in NAV_KEYS:
         html = html.replace("{{nav:%s}}" % key, 'aria-current="page"' if meta.get("nav") == key else "")
