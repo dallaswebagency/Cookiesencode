@@ -3,7 +3,7 @@
    activation email to INBOX; click the link in it once and every enquiry after that arrives. */
 (function () {
   'use strict';
-  var INBOX = 'nakul@dallaswebagency.us';
+  var INBOX = 'hello@cookiesencode.us';
   var ENDPOINT = 'https://formsubmit.co/ajax/' + INBOX;
   var BOOK = (document.querySelector('a[href*="book-a-call/"]') || {}).href || 'book-a-call/';
 
