@@ -1282,3 +1282,11 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .addon:hover > svg { transform: translateX(3px); }
 @media (max-width: 1000px) { .addons__grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .addons__grid { grid-template-columns: 1fr; } }
+/* Topbar email */
+.topbar__inner { position: relative; }
+.topbar__mail { position: absolute; right: 0; top: 50%; transform: translateY(-50%); display: inline-flex; align-items: center; gap: 8px; font-size: .84rem; color: var(--on-dark-text); }
+.topbar__mail svg { width: 15px; height: 15px; color: var(--pale-champagne); }
+.topbar__mail:hover { color: var(--pale-champagne); }
+.mega-cta__mail { display: flex; align-items: center; gap: 8px; margin-top: 16px; color: var(--pale-champagne); font-size: .95rem; }
+.mega-cta__mail svg { width: 16px; height: 16px; }
+@media (max-width: 900px) { .topbar__mail { display: none; } }
