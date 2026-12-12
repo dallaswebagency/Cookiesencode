@@ -1094,3 +1094,28 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .footer__formerly span { color: var(--pale-champagne); font: italic 400 1.1rem/1.2 var(--font-serif); }
 .footer__brand .logo-wrap { width: 100%; max-width: 260px; display: block; }
 .footer__brand .logo-wrap .logo { width: 100%; height: auto; }
+
+/* Trustpilot review pop-up */
+.rv { position: fixed; left: 24px; bottom: 24px; z-index: 60; width: 340px; max-width: calc(100vw - 32px); padding: 18px 20px 16px; border-radius: 12px; background: #fff; color: var(--midnight); box-shadow: 0 24px 60px -20px rgba(16,20,31,.45), 0 0 0 1px rgba(16,20,31,.06); opacity: 0; transform: translateY(16px); transition: opacity .45s var(--ease), transform .45s var(--ease); }
+.rv.is-in { opacity: 1; transform: none; }
+.rv[hidden] { display: none; }
+.rv__close { position: absolute; top: 8px; right: 10px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: transparent; color: var(--steel); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.rv__close:hover { background: var(--mist); color: var(--midnight); }
+.rv__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-right: 26px; }
+.rv__stars { display: flex; gap: 2px; }
+.rv__stars i { width: 20px; height: 20px; display: grid; place-items: center; background: #00B67A; }
+.rv__stars svg { width: 13px; height: 13px; fill: #fff; }
+.rv__src { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; font-size: .86rem; }
+.rv__src svg { width: 16px; height: 16px; fill: #00B67A; }
+.rv__text { margin: 12px 0 14px; font-size: .95rem; line-height: 1.5; color: var(--night); transition: opacity .3s; }
+.rv__who { display: flex; align-items: center; gap: 10px; }
+.rv__avatar { width: 34px; height: 34px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--midnight); color: var(--pale-champagne); font-weight: 600; font-size: .85rem; }
+.rv__name { display: block; font-size: .92rem; }
+.rv__meta { display: block; font-size: .78rem; color: var(--steel); }
+.rv__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 0 0 12px 12px; overflow: hidden; background: var(--mist); }
+.rv__bar i { display: block; height: 100%; width: 100%; background: #00B67A; transform-origin: left; transform: scaleX(0); }
+.rv.is-run .rv__bar i { animation: rvbar 7s linear forwards; }
+.rv:hover .rv__bar i { animation-play-state: paused; }
+@keyframes rvbar { to { transform: scaleX(1); } }
+@media (max-width: 680px) { .rv { left: 12px; right: 12px; bottom: 12px; width: auto; padding: 14px 16px 12px; } .rv__text { font-size: .88rem; margin: 8px 0 10px; } }
+@media (prefers-reduced-motion: reduce) { .rv { transition: none; } .rv.is-run .rv__bar i { animation: none; } }

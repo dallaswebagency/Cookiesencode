@@ -139,6 +139,40 @@
     form.querySelector('.lead-form__done').hidden = false;
   }));
 
+
+  // Trustpilot review pop-up: real reviews, rotates, pauses on hover, can be closed for the session
+  (function () {
+    const box = document.getElementById('rv'), src = document.getElementById('rv-data');
+    if (!box || !src) return;
+    let off = false; try { off = sessionStorage.getItem('rv-off') === '1'; } catch (e) {}
+    if (off) return;
+    const list = JSON.parse(src.textContent);
+    const M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const C = { US: 'United States', AU: 'Australia', GB: 'United Kingdom', ES: 'Spain', BW: 'Botswana' };
+    const t = box.querySelector('.rv__text'), n = box.querySelector('.rv__name'), m = box.querySelector('.rv__meta'), a = box.querySelector('.rv__avatar');
+    let i = Math.floor(Math.random() * list.length), timer, paused = false, left = 7000, started;
+    const show = () => {
+      const r = list[i % list.length]; i++;
+      const [y, mo] = r.d.split('-');
+      t.textContent = '\u201C' + r.t + '\u201D'; n.textContent = r.n;
+      m.textContent = (C[r.c] || r.c) + ' \u00B7 ' + M[+mo - 1] + ' ' + y + ' \u00B7 on Trustpilot';
+      a.textContent = r.n.split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase();
+      box.classList.remove('is-run'); void box.offsetWidth; box.classList.add('is-run');
+      left = 7000; started = Date.now(); timer = setTimeout(show, left);
+    };
+    box.addEventListener('mouseenter', () => { paused = true; clearTimeout(timer); left -= Date.now() - started; });
+    box.addEventListener('mouseleave', () => { if (!paused) return; paused = false; started = Date.now(); timer = setTimeout(show, Math.max(left, 800)); });
+    box.querySelector('.rv__close').addEventListener('click', () => {
+      clearTimeout(timer); box.classList.remove('is-in'); setTimeout(() => (box.hidden = true), 400);
+      try { sessionStorage.setItem('rv-off', '1'); } catch (e) {}
+    });
+    const start = () => { box.hidden = false; requestAnimationFrame(() => box.classList.add('is-in')); show(); };
+    if (matchMedia('(max-width: 680px)').matches) {
+      const onScroll = () => { if (scrollY > innerHeight * 1.2) { removeEventListener('scroll', onScroll); setTimeout(start, 800); } };
+      addEventListener('scroll', onScroll, { passive: true });
+    } else setTimeout(start, 6000);
+  })();
+
   // Footer year
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
