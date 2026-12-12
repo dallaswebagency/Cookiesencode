@@ -1363,3 +1363,10 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 @media (max-width: 640px) { .post-grid { grid-template-columns: 1fr; } }
 .post-side, .post-side__card { min-width: 0; }
 .post-side__card ol li, .post-side__card ol a { white-space: normal; overflow-wrap: anywhere; }
+.wl-plans__hint { display: none; }
+@media (max-width: 760px) {
+  .wl-plans__hint { display: block; margin: 28px 0 -26px; font-size: .85rem; color: var(--deep-champagne); text-align: right; }
+  .wl-plans table { min-width: 620px; }
+  .wl-plans th:first-child, .wl-plans td:first-child { position: sticky; left: 0; z-index: 1; background: #fff; width: 120px; min-width: 120px; box-shadow: 1px 0 0 var(--line); }
+  .wl-plans th:first-child { background: var(--mist); }
+}
