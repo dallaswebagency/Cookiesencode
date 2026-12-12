@@ -1270,3 +1270,15 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .plan__svc li svg { width: 15px; height: 15px; flex: none; color: var(--deep-champagne); }
 .plan--pop .plan__svc li { background: rgba(255,255,255,.06); color: var(--white); }
 .plan--pop .plan__svc li svg { color: var(--pale-champagne); }
+/* Add-on capabilities band */
+.addons__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 36px; }
+.addon { display: flex; align-items: center; gap: 16px; padding: 20px 20px; background: #fff; border: 1px solid var(--line); border-radius: 14px; color: var(--midnight); transition: border-color .2s, transform .2s, box-shadow .2s; }
+.addon:hover { border-color: var(--champagne); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(16,20,31,.08); }
+.addon__icon { width: 44px; height: 44px; flex: none; border-radius: 12px; background: var(--midnight); color: var(--pale-champagne); display: grid; place-items: center; }
+.addon__icon svg { width: 20px; height: 20px; }
+.addon b { display: block; font-size: 1rem; margin-bottom: 3px; }
+.addon small { display: block; color: var(--steel); font-size: .86rem; line-height: 1.45; }
+.addon > svg { width: 18px; height: 18px; flex: none; margin-left: auto; color: var(--deep-champagne); transition: transform .2s; }
+.addon:hover > svg { transform: translateX(3px); }
+@media (max-width: 1000px) { .addons__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .addons__grid { grid-template-columns: 1fr; } }
