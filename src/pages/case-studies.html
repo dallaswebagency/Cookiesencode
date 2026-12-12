@@ -53,7 +53,7 @@
 } -->
 
 <!-- PLACEHOLDERS: case cards, client industries, yearly values and build counts must be replaced with real project data before launch.
-     Lead form: set data-endpoint to your email tool's form URL (Formspree, ConvertKit, Mailchimp, n8n webhook) so the PDF is actually sent. -->
+     Lead form: requests are emailed to nakul@dallaswebagency.us via FormSubmit; send the PDF manually or connect an email tool later. -->
 
 <!-- ================= HERO + FORM ================= -->
 <section class="hero cs-hero plate">
@@ -82,7 +82,8 @@
       <div class="cs-offer__card">
         <h2>Get the free Build Book</h2>
         <p>The full set of builds as a PDF, sent straight to your inbox.</p>
-        <form class="lead-form" data-lead data-endpoint="" novalidate>
+        <form class="lead-form" data-lead data-endpoint="https://formsubmit.co/ajax/nakul@dallaswebagency.us" novalidate>
+          <input type="hidden" name="_subject" value="New Build Book request"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <div class="lead-form__row">
             <label><span>First name</span><input name="first_name" autocomplete="given-name" required></label>
             <label><span>Last name</span><input name="last_name" autocomplete="family-name" required></label>
@@ -94,12 +95,12 @@
             </select>
           </label>
           <button class="btn btn--gold lead-form__btn" type="submit"><svg aria-hidden="true"><use href="#i-download"/></svg> Send me the Build Book</button>
-          <p class="lead-form__note"><svg aria-hidden="true"><use href="#i-lock"/></svg> Sent to your inbox in minutes. No spam, unsubscribe in one click.</p>
+          <p class="lead-form__note"><svg aria-hidden="true"><use href="#i-lock"/></svg> We email it to you personally. No spam, ever.</p>
           <p class="lead-form__error" role="alert" hidden>Please add your name and a valid work email.</p>
           <div class="lead-form__done" hidden>
             <span class="lead-form__done-icon"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
-            <h3>It's on its way.</h3>
-            <p>Check your inbox for the Build Book. While you wait, you can book a free 30-minute call.</p>
+            <h3>Thanks, request received.</h3>
+            <p>We'll email the Build Book to you shortly. Want to talk sooner? Book a free 30-minute call.</p>
             <a class="btn btn--dark" href="{{base}}book-a-call/">Book a call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </form>
@@ -246,7 +247,8 @@
     </div>
     <div class="cs-offer__card reveal d1">
       <h2>Get the free Build Book</h2>
-      <form class="lead-form lead-form--dark" data-lead data-endpoint="" novalidate>
+      <form class="lead-form lead-form--dark" data-lead data-endpoint="https://formsubmit.co/ajax/nakul@dallaswebagency.us" novalidate>
+          <input type="hidden" name="_subject" value="New Build Book request"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <div class="lead-form__row">
             <label><span>First name</span><input name="first_name" autocomplete="given-name" required></label>
             <label><span>Last name</span><input name="last_name" autocomplete="family-name" required></label>
@@ -258,12 +260,12 @@
             </select>
           </label>
           <button class="btn btn--gold lead-form__btn" type="submit"><svg aria-hidden="true"><use href="#i-download"/></svg> Send me the Build Book</button>
-          <p class="lead-form__note"><svg aria-hidden="true"><use href="#i-lock"/></svg> Sent to your inbox in minutes. No spam, unsubscribe in one click.</p>
+          <p class="lead-form__note"><svg aria-hidden="true"><use href="#i-lock"/></svg> We email it to you personally. No spam, ever.</p>
           <p class="lead-form__error" role="alert" hidden>Please add your name and a valid work email.</p>
           <div class="lead-form__done" hidden>
             <span class="lead-form__done-icon"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
-            <h3>It's on its way.</h3>
-            <p>Check your inbox for the Build Book. While you wait, you can book a free 30-minute call.</p>
+            <h3>Thanks, request received.</h3>
+            <p>We'll email the Build Book to you shortly. Want to talk sooner? Book a free 30-minute call.</p>
             <a class="btn btn--dark" href="{{base}}book-a-call/">Book a call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </form>
