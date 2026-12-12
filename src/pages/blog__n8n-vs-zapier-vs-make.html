@@ -1,0 +1,123 @@
+<!--meta {
+  "title": "n8n vs Zapier vs Make: Which Automation Tool to Choose",
+  "description": "A plain-English comparison of n8n, Zapier and Make: how each one bills you, where each one shines and which to pick for your business.",
+  "path": "blog/n8n-vs-zapier-vs-make/",
+  "nav": "company",
+  "crumb": "n8n vs Zapier vs Make: which automation tool fits your business?",
+  "schema": [
+    {
+      "@type": "BlogPosting",
+      "headline": "n8n vs Zapier vs Make: which automation tool fits your business?",
+      "description": "A plain-English comparison of n8n, Zapier and Make: how each one bills you, where each one shines and which to pick for your business.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@type": "Person",
+        "name": "Nakul Chandra",
+        "url": "https://www.linkedin.com/in/nakulchandra/"
+      },
+      "publisher": {
+        "@id": "https://cookiesencode.us/#organization"
+      },
+      "mainEntityOfPage": "https://cookiesencode.us/blog/n8n-vs-zapier-vs-make/",
+      "image": "https://cookiesencode.us/assets/img/og-cover.png",
+      "keywords": "n8n vs Zapier vs Make"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is n8n cheaper than Zapier?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At low volume the difference is small. For long workflows that run often, n8n is usually cheaper because it bills per workflow run rather than per step, and self-hosting removes most usage fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Make easier than n8n?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Make is generally easier for non-technical users thanks to its visual editor and hosted setup. n8n gives more control and custom code options but needs more technical setup, especially when self-hosted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I switch from Zapier to n8n later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Workflows need to be rebuilt rather than imported, but most businesses move their busiest, most expensive workflows first and leave simple ones where they are."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do these tools work with AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All three can call AI models such as GPT or Claude inside a workflow, for example to summarise emails, sort enquiries or draft replies."
+          }
+        }
+      ]
+    }
+  ]
+} -->
+
+<section class="hero ph plate post-hero">
+  {{bitfield:21:64:30}}
+  <div class="container ph__inner">
+    <div class="reveal">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{base}}">Home</a><span class="crumbs__sep">/</span><a href="{{base}}blog/">Blog</a><span class="crumbs__sep">/</span><span aria-current="page">Automation</span></nav>
+      <span class="label">Automation</span>
+      <h1>n8n vs Zapier vs Make: which automation tool fits your business?</h1>
+      <p class="post-meta"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="36" height="36"><span><b>Nakul Chandra</b>, Founder</span><span>12 December 2026</span><span>8 min read</span></p>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container post">
+    <article class="prose post__body">
+      <p class="post__intro">Zapier, Make and n8n all connect your apps and automate repetitive work. They look similar on the surface, but they bill you in very different ways, and that difference decides which one is cheapest for your business.</p>
+      <h2 id="s0">The one difference that matters most: how they count</h2><p><b>Zapier</b> counts tasks. Roughly, every action step that runs in a workflow uses a task. A five-step workflow that runs once can use several tasks.</p><p><b>Make</b> counts each module that runs in a scenario, so it is also billed by the step, but its plans usually include far more units for the money than Zapier.</p><p><b>n8n</b> counts executions. One run of a workflow is one execution, however many steps it has. n8n is also open source, so you can host it yourself and pay only for the server.</p><p>For a short two-step workflow the difference is small. For long workflows that run thousands of times a month, the gap between per-step and per-run billing can be large. Prices and plan limits change often, so always check each vendor's current pricing page before you decide.</p><h2 id="s1">When Zapier is the right choice</h2><p>Zapier is the easiest to learn and has the widest catalogue of ready-made app connections. If you need a few simple automations, your team wants to build them without help and volume is low, Zapier is hard to beat for speed.</p><h2 id="s2">When Make is the right choice</h2><p>Make has a visual canvas that handles branching, loops and data transformation well, and usually costs less than Zapier at the same volume. It suits teams that want more control without writing code.</p><h2 id="s3">When n8n is the right choice</h2><p>n8n suits higher volumes, longer workflows and businesses that care where their data lives. Self-hosting keeps data on your own server, and it handles custom code and AI steps well. The trade-off is that someone needs to set it up, host it and keep it updated.</p><h2 id="s4">What we usually recommend</h2><p>For most growing businesses we build on n8n, because per-run billing stays predictable as volume grows and self-hosting keeps data under your control. We still use Zapier or Make when a client already relies on them, or when a connector only exists there.</p><p>The tool matters less than the design. A well-built workflow logs every run, retries failures and alerts someone when something breaks. That is what we build in our <a href="{{base}}services/automations/">business process automation</a> work, along with <a href="{{base}}services/custom-software/integrations/">custom API integrations</a> for systems that have no ready-made connector.</p>
+    </article>
+    <aside class="post-side">
+      <div class="post-side__card"><span class="post-side__t">In this article</span><ol><li><a href="#s0">The one difference that matters most: how they count</a></li><li><a href="#s1">When Zapier is the right choice</a></li><li><a href="#s2">When Make is the right choice</a></li><li><a href="#s3">When n8n is the right choice</a></li><li><a href="#s4">What we usually recommend</a></li></ol></div>
+      <div class="post-side__card post-side__card--dark"><span class="post-side__t">Related services</span><a class="post-side__link" href="{{base}}services/automations/">Business process automation <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="post-side__link" href="{{base}}services/custom-software/integrations/">API integrations <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--gold btn--sm" href="{{base}}book-a-call/">Book a free AI call</a></div>
+    </aside>
+  </div>
+</section>
+<section class="section plate mist">
+  <div class="container faq">
+    <div class="faq__side">
+      <span class="label">Questions</span>
+      <h2>Questions people ask.</h2>
+      <p class="lead">Short answers to the questions we hear most about this topic.</p>
+      <div class="faq__card">
+        <span class="faq__card-icon"><svg aria-hidden="true"><use href="#i-handshake"/></svg></span>
+        <h3>Still have questions?</h3>
+        <p>Book a free 30-minute call and get straight answers for your business.</p>
+        <a class="btn btn--gold" href="{{base}}book-a-call/">Book a call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="faq__list">
+<details open><summary><span>Is n8n cheaper than Zapier?</span><i aria-hidden="true"></i></summary><div class="answer">At low volume the difference is small. For long workflows that run often, n8n is usually cheaper because it bills per workflow run rather than per step, and self-hosting removes most usage fees.</div></details>
+<details><summary><span>Is Make easier than n8n?</span><i aria-hidden="true"></i></summary><div class="answer">Make is generally easier for non-technical users thanks to its visual editor and hosted setup. n8n gives more control and custom code options but needs more technical setup, especially when self-hosted.</div></details>
+<details><summary><span>Can I switch from Zapier to n8n later?</span><i aria-hidden="true"></i></summary><div class="answer">Yes. Workflows need to be rebuilt rather than imported, but most businesses move their busiest, most expensive workflows first and leave simple ones where they are.</div></details>
+<details><summary><span>Do these tools work with AI?</span><i aria-hidden="true"></i></summary><div class="answer">Yes. All three can call AI models such as GPT or Claude inside a workflow, for example to summarise emails, sort enquiries or draft replies.</div></details>
+    </div>
+  </div>
+</section>
+<section class="section cta-band plate">
+  {{bitfield:31:64:22}}
+  <div class="container cta-band__inner">
+    <div class="reveal">
+      <span class="label">Start here. Growth, encoded.</span>
+      <h2>Want help putting this into practice?</h2>
+      <p class="hero__text">Book a free 30-minute call. Bring your question and leave with a clear next step.</p>
+    </div>
+    <div class="cta-band__side reveal d1">
+      <div class="cta-band__who"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="72" height="72" ><div><b>Nakul Chandra</b><span>Founder, 15+ years in AI, automation and product building</span></div></div>
+      <a class="btn btn--gold" href="{{base}}book-a-call/">Book a free 30-minute call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>

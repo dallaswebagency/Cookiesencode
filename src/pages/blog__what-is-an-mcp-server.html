@@ -1,0 +1,123 @@
+<!--meta {
+  "title": "What Is an MCP Server? A Plain-English Guide for Business",
+  "description": "MCP servers let AI assistants like Claude and ChatGPT safely use your CRM, database and tools. What they are, how they work and when a business needs one.",
+  "path": "blog/what-is-an-mcp-server/",
+  "nav": "company",
+  "crumb": "What is an MCP server, and does your business need one?",
+  "schema": [
+    {
+      "@type": "BlogPosting",
+      "headline": "What is an MCP server, and does your business need one?",
+      "description": "MCP servers let AI assistants like Claude and ChatGPT safely use your CRM, database and tools. What they are, how they work and when a business needs one.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@type": "Person",
+        "name": "Nakul Chandra",
+        "url": "https://www.linkedin.com/in/nakulchandra/"
+      },
+      "publisher": {
+        "@id": "https://cookiesencode.us/#organization"
+      },
+      "mainEntityOfPage": "https://cookiesencode.us/blog/what-is-an-mcp-server/",
+      "image": "https://cookiesencode.us/assets/img/og-cover.png",
+      "keywords": "what is an MCP server"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is MCP only for Claude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. MCP is an open standard. Anthropic created it, but ChatGPT and many other AI tools and agent frameworks support it too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an MCP server or an API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You usually need both. Your system has an API; the MCP server wraps the parts of that API you want AI to use, with descriptions, permissions and guardrails an AI can work with."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to connect AI to our systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be, when the server limits access, requires approval for changes and logs every action. Never connect AI tools to MCP servers you do not trust."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to build an MCP server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A focused internal server with a handful of tools is often live within a few weeks. Public servers for SaaS products take longer because of sign-in, permissions and testing."
+          }
+        }
+      ]
+    }
+  ]
+} -->
+
+<section class="hero ph plate post-hero">
+  {{bitfield:21:64:30}}
+  <div class="container ph__inner">
+    <div class="reveal">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="{{base}}">Home</a><span class="crumbs__sep">/</span><a href="{{base}}blog/">Blog</a><span class="crumbs__sep">/</span><span aria-current="page">AI for business</span></nav>
+      <span class="label">AI for business</span>
+      <h1>What is an MCP server, and does your business need one?</h1>
+      <p class="post-meta"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="36" height="36"><span><b>Nakul Chandra</b>, Founder</span><span>12 December 2026</span><span>7 min read</span></p>
+    </div>
+  </div>
+</section>
+<section class="section plate paper">
+  <div class="container post">
+    <article class="prose post__body">
+      <p class="post__intro">AI assistants are good at talking, but on their own they cannot see your CRM, check an order or update a record. Model Context Protocol, or MCP, is the open standard that fixes that, and an MCP server is the piece that connects an AI to your systems.</p>
+      <h2 id="s0">MCP in one paragraph</h2><p>MCP is an open standard, first released by Anthropic in late 2024, for connecting AI applications to outside tools and data. It is often compared to a USB-C port for AI: build one connector and any AI app that supports the standard can use it. OpenAI announced support for MCP in 2025, and today Claude, ChatGPT and many AI agent frameworks can connect to MCP servers.</p><h2 id="s1">What an MCP server actually does</h2><p>An MCP server sits between an AI assistant and one of your systems. It tells the AI which actions it is allowed to take, such as "look up a customer", "create a support ticket" or "check stock", and it carries out those actions on the AI's behalf.</p><p>Crucially, the server is in charge of permissions. It decides what the AI can read, what it can change and which actions need a person to approve them first. That is what makes it safe to let AI near live business data.</p><h2 id="s2">Signs your business could use one</h2><p><b>Your team copies data into AI chats.</b> If staff paste customer records or reports into ChatGPT to get answers, an MCP server lets the AI read the right data directly, with the right permissions.</p><p><b>You want AI to take actions, not just answer.</b> Creating tickets, updating deals or booking jobs from a chat needs a safe connection to those systems.</p><p><b>You run a SaaS product.</b> A public MCP server lets your customers use your product from inside Claude or ChatGPT, which is quickly becoming something buyers expect.</p><h2 id="s3">What to get right</h2><p>Security is the part to take seriously. Give each tool the minimum access it needs, add read-only modes and approval steps for anything that changes data, and log every call so you can see exactly what the AI did. Only connect AI assistants to servers you trust.</p><p>We design, build and host custom MCP servers as part of our <a href="{{base}}services/ai-automation/mcp-servers/">MCP server development</a> service, and they pair naturally with <a href="{{base}}services/ai-agents-workflows/">AI agents</a> that run multi-step work.</p>
+    </article>
+    <aside class="post-side">
+      <div class="post-side__card"><span class="post-side__t">In this article</span><ol><li><a href="#s0">MCP in one paragraph</a></li><li><a href="#s1">What an MCP server actually does</a></li><li><a href="#s2">Signs your business could use one</a></li><li><a href="#s3">What to get right</a></li></ol></div>
+      <div class="post-side__card post-side__card--dark"><span class="post-side__t">Related services</span><a class="post-side__link" href="{{base}}services/ai-automation/mcp-servers/">MCP server development <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="post-side__link" href="{{base}}services/ai-agents-workflows/">AI agents and workflows <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--gold btn--sm" href="{{base}}book-a-call/">Book a free AI call</a></div>
+    </aside>
+  </div>
+</section>
+<section class="section plate mist">
+  <div class="container faq">
+    <div class="faq__side">
+      <span class="label">Questions</span>
+      <h2>Questions people ask.</h2>
+      <p class="lead">Short answers to the questions we hear most about this topic.</p>
+      <div class="faq__card">
+        <span class="faq__card-icon"><svg aria-hidden="true"><use href="#i-handshake"/></svg></span>
+        <h3>Still have questions?</h3>
+        <p>Book a free 30-minute call and get straight answers for your business.</p>
+        <a class="btn btn--gold" href="{{base}}book-a-call/">Book a call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="faq__list">
+<details open><summary><span>Is MCP only for Claude?</span><i aria-hidden="true"></i></summary><div class="answer">No. MCP is an open standard. Anthropic created it, but ChatGPT and many other AI tools and agent frameworks support it too.</div></details>
+<details><summary><span>Do I need an MCP server or an API?</span><i aria-hidden="true"></i></summary><div class="answer">You usually need both. Your system has an API; the MCP server wraps the parts of that API you want AI to use, with descriptions, permissions and guardrails an AI can work with.</div></details>
+<details><summary><span>Is it safe to connect AI to our systems?</span><i aria-hidden="true"></i></summary><div class="answer">It can be, when the server limits access, requires approval for changes and logs every action. Never connect AI tools to MCP servers you do not trust.</div></details>
+<details><summary><span>How long does it take to build an MCP server?</span><i aria-hidden="true"></i></summary><div class="answer">A focused internal server with a handful of tools is often live within a few weeks. Public servers for SaaS products take longer because of sign-in, permissions and testing.</div></details>
+    </div>
+  </div>
+</section>
+<section class="section cta-band plate">
+  {{bitfield:31:64:22}}
+  <div class="container cta-band__inner">
+    <div class="reveal">
+      <span class="label">Start here. Growth, encoded.</span>
+      <h2>Want help putting this into practice?</h2>
+      <p class="hero__text">Book a free 30-minute call. Bring your question and leave with a clear next step.</p>
+    </div>
+    <div class="cta-band__side reveal d1">
+      <div class="cta-band__who"><img src="{{base}}assets/img/nakul-chandra.webp" alt="Nakul Chandra" width="72" height="72" ><div><b>Nakul Chandra</b><span>Founder, 15+ years in AI, automation and product building</span></div></div>
+      <a class="btn btn--gold" href="{{base}}book-a-call/">Book a free 30-minute call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>

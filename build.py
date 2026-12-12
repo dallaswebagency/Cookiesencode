@@ -42,6 +42,7 @@ HEAD = """<!DOCTYPE html>
   <meta name="twitter:description" content="{description}">
   <meta name="twitter:image" content="{site}assets/img/og-cover.png">{robots}
   <link rel="icon" type="image/svg+xml" href="{base}favicon.svg">
+  <link rel="preload" href="{base}assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{base}assets/css/main.css">
   <!-- GA4 / Google Tag Manager: paste the container snippet here when the ID is ready -->
   <script type="application/ld+json">{schema}</script>
@@ -68,7 +69,7 @@ ORG = {
 }
 
 CRUMB_NAMES = {"services": "How we help", "ai-automation": "AI & Automation", "custom-software": "Custom Software",
-    "digital-growth": "Digital Growth", "agency-partners": "For agencies"}
+    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog"}
 
 
 def bitfield(seed, cols, rows):
