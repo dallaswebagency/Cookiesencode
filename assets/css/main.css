@@ -1492,3 +1492,28 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .tp-badge__row p { margin: 0; font-size: .82rem; }
 .tp-badge__row .tp-badge__brand { padding: 0; border: 0; font-size: .85rem; gap: 4px; }
 .tp-badge__row .tp-badge__brand svg { width: 14px; height: 14px; }
+/* testimonials page */
+.tsr-sum { padding-block: 48px; }
+.tsr-sum__inner { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; padding: 28px 32px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px var(--line); }
+.tsr-sum__score { display: flex; flex-direction: column; line-height: 1; }
+.tsr-sum__score b { font-size: 3.4rem; font-weight: 700; color: var(--midnight); }
+.tsr-sum__score span { font-size: .9rem; color: var(--steel); margin-top: 6px; }
+.tsr-sum__text { flex: 1 1 320px; }
+.tsr-sum__line { display: flex; align-items: center; gap: 12px; font-size: 1.2rem; color: var(--midnight); }
+.tsr-sum__text p { margin: 8px 0 0; color: var(--steel); }
+.tsr-note { max-width: 720px; margin: 0 0 28px; color: var(--steel); font-size: .98rem; }
+.tsr-grid { columns: 3 320px; column-gap: 22px; }
+.tsr { break-inside: avoid; margin: 0 0 22px; padding: 24px; border-radius: 14px; background: #fff; color: var(--midnight); box-shadow: 0 0 0 1px var(--line), 0 18px 40px -30px rgba(16,20,31,.35); }
+.tsr__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.tsr .tp__star, .tsr-sum .tp__star { width: 20px; height: 20px; }
+.tsr .tp__star svg, .tsr-sum .tp__star svg { width: 14px; height: 14px; }
+.tsr .tp__stars, .tsr-sum .tp__stars { display: inline-flex; gap: 2px; }
+.tsr__date { font-size: .85rem; color: var(--steel); }
+.tsr h3 { margin: 0 0 8px; font-size: 1.12rem; line-height: 1.35; }
+.tsr p { margin: 0 0 10px; font-size: 1rem; line-height: 1.6; color: #3a4050; }
+.tsr__who { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.tsr__ava { width: 40px; height: 40px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--pale-champagne); font-weight: 700; font-size: .85rem; }
+.tsr__who b { display: block; font-size: .98rem; }
+.tsr__who span { font-size: .84rem; color: var(--steel); }
+@media (max-width: 600px) { .tsr-sum__inner { padding: 22px; gap: 18px; } .tsr { padding: 20px; } }
+.tsr-wall { padding-top: 56px; } .tsr-sum { padding-bottom: 0; } .tsr-wall .sr-only { position: absolute; }

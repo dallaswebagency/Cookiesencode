@@ -69,7 +69,7 @@ ORG = {
 }
 
 CRUMB_NAMES = {"services": "How we help", "ai-automation": "AI & Automation", "custom-software": "Custom Software",
-    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog"}
+    "digital-growth": "Digital Growth", "agency-partners": "For agencies", "blog": "Blog", "testimonials": "Testimonials"}
 
 
 def bitfield(seed, cols, rows):
