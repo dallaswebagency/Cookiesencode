@@ -13,7 +13,7 @@
     { key: 'problem', bot: "Got it. In a sentence or two, what's the problem you'd like to solve?", input: 'text', placeholder: 'e.g. We miss calls after hours and lose leads' },
     { key: 'who', bot: 'Thanks. Which best describes you?', options: ['Business', 'Startup or SaaS', 'Agency', 'Something else'] },
     { key: 'timeline', bot: 'How soon would you like to start?', options: ['As soon as possible', 'Within a month', 'In 1 to 3 months', 'Just exploring'] },
-    { key: 'budget', bot: 'Roughly what monthly budget do you have in mind?', options: ['Under $1,500', '$1,500 to $3,000', '$3,000 to $6,000', '$6,000+', 'Not sure yet'] },
+    { key: 'budget', bot: 'Roughly what monthly budget do you have in mind?', options: ['Under $1,000', '$1,000 to $2,500', '$2,500 to $5,000', '$5,000+', 'Not sure yet'] },
     { key: 'name', bot: 'Nearly done. What is your name?', input: 'text', placeholder: 'Your name', required: true },
     { key: 'email', bot: 'And the best email to reach you?', input: 'email', placeholder: 'you@company.com', required: true },
     { key: 'company', bot: 'Company name or website? (optional)', input: 'text', placeholder: 'Company or website', skip: true }
