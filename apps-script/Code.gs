@@ -6,7 +6,7 @@
  */
 var ADMIN_EMAIL = 'nc@cookiesencode.us';
 var BRAND = 'Cookies Encode';
-var SITE = 'https://dallaswebagency.github.io/Cookiesencode/';
+var SITE = 'https://cookiesencode.us/';
 var LOGO = SITE + 'assets/img/logo-email-dark.png';
 var PHOTO = SITE + 'assets/img/nakul-chandra.jpg';
 var BOOK = SITE + 'book-a-call/';
