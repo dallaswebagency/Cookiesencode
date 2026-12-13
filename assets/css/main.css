@@ -1471,3 +1471,15 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .ucpick__ctas { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 @media (max-width: 1000px) { .ucd__head, .ucpick { grid-template-columns: 1fr; } .ucc-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .ucc-grid { grid-template-columns: 1fr; } .ucx-i { grid-template-columns: 40px 1fr 18px; padding: 16px; } .ucx-i__c { display: none; } .ucpick { padding: 28px 22px; } }
+/* Single client testimonial */
+.tst { padding-top: 64px; padding-bottom: 64px; }
+.tst__box { margin: 0 auto; max-width: 820px; text-align: center; }
+.tst__stars { display: inline-flex; gap: 4px; }
+.tst__stars svg { width: 22px; height: 22px; fill: #00B67A; }
+.tst blockquote { margin: 20px 0 26px; font: italic 400 clamp(1.4rem, 2.6vw, 2rem)/1.35 var(--font-serif, "Instrument Serif"), serif; color: var(--midnight); }
+.tst figcaption { display: inline-flex; align-items: center; gap: 12px; text-align: left; }
+.tst__av { width: 44px; height: 44px; border-radius: 50%; background: var(--midnight); color: var(--pale-champagne); display: grid; place-items: center; font-weight: 600; font-size: .88rem; }
+.tst figcaption b { display: block; }
+.tst figcaption small { color: var(--steel); font-size: .84rem; }
+.tst__more { display: block; margin-top: 22px; font-size: .9rem; color: var(--deep-champagne); font-weight: 500; }
+.tst__more:hover { color: var(--midnight); }
