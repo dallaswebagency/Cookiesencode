@@ -61,7 +61,7 @@ ORG = {
     "areaServed": ["North America", "Europe", "Australia"],
     "logo": SITE + "favicon.svg",
     "image": SITE + "assets/img/og-cover.png",
-    "email": "hello@cookiesencode.us",
+    "email": "nc@cookiesencode.us",
     "address": {"@type": "PostalAddress", "streetAddress": "2870 Liberty Street, 36", "addressLocality": "Dallas", "addressRegion": "TX", "postalCode": "75212", "addressCountry": "US"},
     "sameAs": ["https://www.linkedin.com/company/cookiesencode/", "https://www.trustpilot.com/review/dallaswebagency.us"],
     "alternateName": "Dallas Web Agency",
