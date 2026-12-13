@@ -806,16 +806,16 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 @media (max-width: 680px) { .founder-card { flex-direction: column; align-items: flex-start; } .founder-card img { width: 140px; height: 140px; } }
 
 /* Hero Trustpilot badge */
-.tp-badge { position: absolute; right: 0; bottom: 96px; width: 300px; padding: 24px 26px 22px; border-radius: 14px; background: #fff; color: var(--midnight); box-shadow: 0 40px 80px -30px rgba(0,0,0,.65); transform: rotate(-2deg); }
+.tp-badge { position: absolute; right: 0; bottom: 96px; width: 220px; padding: 14px 16px 12px; border-radius: 14px; background: #fff; color: var(--midnight); box-shadow: 0 40px 80px -30px rgba(0,0,0,.65); transform: rotate(-2deg); }
 .tp-badge__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.tp-badge__top b { font-size: 1.35rem; font-weight: 700; }
+.tp-badge__top b { font-size: 1.05rem; font-weight: 700; }
 .tp__stars { display: flex; gap: 3px; }
 .tp__star { width: 26px; height: 26px; display: grid; place-items: center; background: #00B67A; }
 .tp__star svg { width: 18px; height: 18px; fill: #fff; }
-.tp-badge p { margin: 14px 0 16px; font-size: .95rem; color: var(--steel); }
+.tp-badge p { margin: 6px 0 8px; font-size: .88rem; color: var(--steel); }
 .tp-badge p strong { color: var(--midnight); }
-.tp-badge__brand { display: flex; align-items: center; gap: 7px; padding-top: 14px; border-top: 1px solid var(--line); font-weight: 700; font-size: 1.1rem; letter-spacing: -.01em; }
-.tp-badge__brand svg { width: 22px; height: 22px; fill: #00B67A; }
+.tp-badge__brand { display: flex; align-items: center; gap: 7px; padding-top: 8px; border-top: 1px solid var(--line); font-weight: 700; font-size: .95rem; letter-spacing: -.01em; }
+.tp-badge__brand svg { width: 17px; height: 17px; fill: #00B67A; }
 @media (max-width: 1240px) { .tp-badge { position: relative; right: auto; bottom: auto; margin-top: 40px; transform: none; } }
 .founder-card__skills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
 .founder-card__skills li { padding: 4px 10px; border-radius: 999px; font-size: .76rem; font-weight: 600; color: var(--pale-champagne); border: 1px solid rgba(220,200,162,.35); }
@@ -1059,7 +1059,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
   .cmp__cta .btn { width: 100%; white-space: normal; text-align: center; }
   .rotator { min-height: 2.2em; }
   .footer__brand .logo-wrap { width: 220px; }
-  .tp-badge { width: 100%; max-width: 340px; }
+  .tp-badge { width: auto; max-width: 240px; }
   .stats li b { font-size: 2.2rem; }
   .book h2 { font-size: 2.2rem; }
 }
@@ -1127,7 +1127,7 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .cb__launch svg { width: 22px; height: 22px; }
 .cb__dot { position: absolute; top: 6px; left: 34px; width: 9px; height: 9px; border-radius: 50%; background: #00B67A; box-shadow: 0 0 0 2px var(--pale-champagne); }
 .cb.is-open .cb__launch { display: none; }
-.cb__panel { position: absolute; right: 0; bottom: 0; width: 380px; max-width: calc(100vw - 32px); height: min(600px, calc(100vh - 48px)); display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: #fff; color: var(--midnight); box-shadow: 0 40px 80px -30px rgba(16,20,31,.6), 0 0 0 1px rgba(16,20,31,.06); animation: cbIn .3s var(--ease); }
+.cb__panel { position: absolute; right: 0; bottom: 0; width: 380px; max-width: calc(100vw - 32px); height: min(520px, calc(100vh - 160px)); display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: #fff; color: var(--midnight); box-shadow: 0 40px 80px -30px rgba(16,20,31,.6), 0 0 0 1px rgba(16,20,31,.06); animation: cbIn .3s var(--ease); }
 .cb__panel[hidden] { display: none; }
 @keyframes cbIn { from { opacity: 0; transform: translateY(12px); } }
 .cb__head { display: flex; align-items: center; gap: 12px; padding: 16px 18px; background: var(--midnight); color: var(--white); }
@@ -1483,3 +1483,12 @@ em.gold, .gold { font-style: normal; color: var(--deep-champagne); }
 .tst figcaption small { color: var(--steel); font-size: .84rem; }
 .tst__more { display: block; margin-top: 22px; font-size: .9rem; color: var(--deep-champagne); font-weight: 500; }
 .tst__more:hover { color: var(--midnight); }
+/* compact hero Trustpilot badge */
+.tp-badge { width: 232px; }
+.tp-badge .tp__star { width: 19px; height: 19px; }
+.tp-badge .tp__star svg { width: 13px; height: 13px; }
+.tp-badge .tp__stars { gap: 2px; }
+.tp-badge__row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.tp-badge__row p { margin: 0; font-size: .82rem; }
+.tp-badge__row .tp-badge__brand { padding: 0; border: 0; font-size: .85rem; gap: 4px; }
+.tp-badge__row .tp-badge__brand svg { width: 14px; height: 14px; }
